@@ -32,15 +32,18 @@ Client API allows follow:
 ### C++ API
 * request start background inspection:
 ```C++
-async_backend_control_result ioremap::elliptics::session::start_inspect(const address &addr, uint32_t backend_id);
+async_backend_control_result
+ioremap::elliptics::session::start_inspect(const address &addr, uint32_t backend_id);
 ```
 * request stop background inspection:
 ```C++
-async_backend_control_result ioremap::elliptics::session::stop_inspect(const address &addr, uint32_t backend_id);
+async_backend_control_result
+ioremap::elliptics::session::stop_inspect(const address &addr, uint32_t backend_id);
 ```
 * request backend's status which includes background inspection status:
 ```C++
-async_backend_status_result ioremap::elliptics::session::request_backends_status(const address &addr);
+async_backend_status_result
+ioremap::elliptics::session::request_backends_status(const address &addr);
 ```
 
 ### Python API
